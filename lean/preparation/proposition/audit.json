@@ -1,0 +1,73 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The natural-number quantifier includes the empty vertex set and allows zero degree and disconnected graphs.",
+      "clause": "finite-simple-graph",
+      "conclusion": "At each order the graph is compared with the complete graph on that same vertex set.",
+      "definitions": "The simple graph type supplies undirected adjacency and excludes loops. Relabeling a graph with any finite vertex set by the finite index type preserves the matrix up to permutation.",
+      "dependencies": "This clause relies on the Mathlib finite index type and simple graph structure, together with invariance under relabeling.",
+      "hypotheses": "The type imposes finiteness and simplicity, and the separate drawing hypothesis supplies planarity.",
+      "nonvacuity": "Edgeless graphs on every finite vertex set admit drawings with distinct vertex points.",
+      "quantifiers": "Every natural-number order and every simple graph on a finite vertex set are universally quantified.",
+      "scope_and_credit": "The paper introduces a simple graph on a finite enumerated vertex set in Section One. The planar branch of Conjecture One uses this domain.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The universal conditions on arcs admit isolated vertices, graphs without edges and the empty graph.",
+      "clause": "planar-embedding",
+      "conclusion": "Once a drawing exists the graph must obey the energy comparison, regardless of which drawing witnesses planarity.",
+      "definitions": "An edge is represented once using the vertex order. A continuous injective arc on the unit interval has the indicated endpoints, avoids all other vertex points, and can intersect another arc only at a common endpoint.",
+      "dependencies": "The drawing uses continuous functions on Mathlib’s unit interval and point and arc injectivity. Compactness of the interval and the Hausdorff plane give the usual embedded arcs.",
+      "hypotheses": "Planarity is supplied as an antecedent on the input graph. The definition places its drawing in the product of two real lines.",
+      "nonvacuity": "A single vertex and the three sides of a triangle give examples with a planar drawing, including examples with edges.",
+      "quantifiers": "For each graph satisfying the hypothesis there exist vertex positions and one arc for each edge, subject to conditions on every vertex and each relevant edge pair.",
+      "scope_and_credit": "This encodes genus zero in the planar branch of the authors’ Conjecture One. Theorem Fifteen establishes a special case for commuting graphs of finite nonabelian groups.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "With fewer than three vertices there are no off-diagonal common neighbors in a simple graph, and all diagonal entries are zero.",
+      "clause": "common-neighborhood-matrix",
+      "conclusion": "The resulting real matrix is symmetric because interchanging the two vertices leaves each common-neighbor count unchanged.",
+      "definitions": "Diagonal entries are zero. Off the diagonal the filter counts vertices adjacent to both endpoints, with endpoint exclusion explicit. Simplicity already prevents either endpoint from being a common neighbor.",
+      "dependencies": "Finite filtering and cardinality define the entries. The local Hermitian lemma establishes symmetry for the subsequent eigenvalue family.",
+      "hypotheses": "The input graph is simple, so the two adjacency conditions produce the ordinary intersection of the neighbor sets.",
+      "nonvacuity": "A three-vertex path gives a positive off-diagonal entry for its endpoints through the central vertex.",
+      "quantifiers": "The construction assigns a real entry to every ordered pair of graph vertices, covering both diagonal and off-diagonal positions.",
+      "scope_and_credit": "The formula follows the explicit definition on printed page one and the adjacency square minus the degree matrix identity. The intervening sentence giving a degree as the matrix diagonal conflicts with both and describes the diagonal of the adjacency square.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The sum for order zero is empty. At orders one and two the common neighborhood matrices are zero.",
+      "clause": "common-neighborhood-energy",
+      "conclusion": "The resulting real number is common neighborhood energy, applied to both the input graph and the complete graph in the target.",
+      "definitions": "The Hermitian eigenvalue family is real and runs over the entire finite index type. Taking absolute values before summing agrees with weighting each distinct eigenvalue by its multiplicity.",
+      "dependencies": "The math uses the eigenvalue family from the Hermitian matrix API, absolute value over the reals and finite summation.",
+      "hypotheses": "Real symmetry is supplied by the local matrix lemma. The energy definition works for each graph in the stated domain.",
+      "nonvacuity": "A complete graph with three vertices has nonzero common neighborhood energy and lies in the planar class.",
+      "quantifiers": "For each finite input graph the sum ranges over one index for each eigenvalue with algebraic multiplicity.",
+      "scope_and_credit": "Section One attributes common neighborhood energy to Alwardi, Soner and Gutman. The corrected Chinese manuscript places the same absolute eigenvalue sum with multiplicity in its own display.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Lemma One gives the complete graph formula at positive orders. The empty complete graph has zero energy by its empty eigenvalue sum.",
+      "clause": "complete-graph-comparison",
+      "conclusion": "The target is the non-strict upper bound by the energy of the complete graph. This is the negation of the strict definition of hyperenergetic on page two.",
+      "definitions": "The top graph on the same finite index type is the complete graph. Its common neighborhood energy is the comparison value.",
+      "dependencies": "The proposition uses the defined drawing and two instances of the same spectral energy function. The manuscript gives the benchmark at positive orders in lines seventeen through nineteen and records the empty sum in line twenty-one.",
+      "hypotheses": "Only the input graph must have a planar drawing. The complete graph is determined solely by the number of vertices.",
+      "nonvacuity": "The planar triangle is a nonzero energy example with equality because it is itself the complete graph on three vertices.",
+      "quantifiers": "For every order and every finite simple graph of that order the implication holds subject to the supplied planar drawing assumption.",
+      "scope_and_credit": "The original question is the planar alternative in Nath, Fasfous, Das and Shang’s Conjecture One, in Section Four on page eleven.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "0f3f997302d22b5d75f3069be24afa8f38a883e0f2a0c00f87903b468b530bcc",
+  "repository": "lean4human/L4H-20261212-042907-6E28-PlanarGraphsHaveBoundedCommonNeighborhoodEnergy",
+  "reviewer_operation": "site-review-KxTn9SeXUwfPiuY7r3_rjIDGRWpU8h2HQtBbHPqzBzk",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Conjecture One on printed page eleven expressly includes planar graphs. The five clauses match its finite simple graph domain, planarity, common neighborhood matrix, spectral energy and complete graph comparison. The strict threshold on printed page two fixes the non-strict direction. Lemma One explains the benchmark at positive orders. At order zero the energy is the empty spectral sum. The corrected Chinese statement, English statement and their assumptions express the same definitions and comparison. The paper attributes the energy and benchmark to Alwardi, Soner and Gutman and gives a restricted planar commuting graph result in Theorem Fifteen.",
+  "source_digest": "bad217260a668738f049d08f90ec2a46fcc16f0815fcadeccaf7630d7255dcf5",
+  "target_id": "proposition"
+}

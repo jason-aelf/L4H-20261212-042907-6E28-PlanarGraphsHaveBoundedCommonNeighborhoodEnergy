@@ -24,6 +24,30 @@
           "value": "考察平面性是否足以保证图的共同邻域能量不超过同阶完全图的共同邻域能量。"
         }
       },
+      "review": {
+        "boundary_cases": "At orders zero, one and two, both energies vanish. The manuscript uses the complete graph polynomial at positive orders and gives the empty graph a zero benchmark by the empty spectral sum.",
+        "correspondence": {
+          "conclusion": "The input graph’s common neighborhood energy is at most the energy of the complete graph of the same order, matching the negation of the paper’s strict hyperenergetic comparison.",
+          "correspondence": "Finite relabeling by initial numeric indexes preserves adjacency, planarity, and the spectrum. The complete graph on the relabeled set supplies the same comparison value.",
+          "definitions": "Section One defines the real symmetric common neighborhood matrix with zero diagonal and common-neighbor counts off the diagonal. Its energy is the sum of absolute eigenvalues repeated by multiplicity.",
+          "hypotheses": "The statement concerns finite undirected simple graphs. The Lean hypothesis specifies distinct planar vertex points and simple edge arcs meeting only at shared endpoints.",
+          "reviewer": "site-review-KxTn9SeXUwfPiuY7r3_rjIDGRWpU8h2HQtBbHPqzBzk",
+          "scope": "The entry follows the planar alternative named by the four authors. Their planar commuting-graph theorem applies to the graphs of finite nonabelian groups.",
+          "source_statement": "Conjecture One in Section Four on printed page eleven asks whether a planar or toroidal graph is free of common neighborhood hyperenergy. This target takes the separately stated planar alternative."
+        },
+        "dependencies": "The Lean target imports Mathlib and defines the drawing, matrix, real symmetry proof and energy locally. The target proposition compares two instances of the same energy definition.",
+        "domains": "The order is a natural number. The graph is a simple undirected graph on that many vertices. The drawing lies in the real plane and energies are real numbers.",
+        "evidence": {
+          "audit_sha256": "2c1138d4aa72b33f1fc04edb71909262b131724f1d7cb421901b54efb80d8ac4",
+          "owner_pull_request": 1,
+          "proposal_sha256": "0f3f997302d22b5d75f3069be24afa8f38a883e0f2a0c00f87903b468b530bcc"
+        },
+        "nonvacuity": "Every edgeless finite graph is planar. A triangle is planar and has positive energy, and its comparison with the complete graph of the same order attains equality.",
+        "preparer": "site-publication-0c199a7b98fde8e833eb7ccbc5a865d57864a204",
+        "reviewer": "site-review-KxTn9SeXUwfPiuY7r3_rjIDGRWpU8h2HQtBbHPqzBzk",
+        "source_sha256": "bad217260a668738f049d08f90ec2a46fcc16f0815fcadeccaf7630d7255dcf5",
+        "target_digest": "8f310a45bce267f344488516f48033ce5172fe80feecd0f68920994d3786edb2"
+      },
       "source": {
         "authors": [
           "Rajat Kanti Nath",
@@ -37,7 +61,7 @@
         "revision": "0c199a7b98fde8e833eb7ccbc5a865d57864a204",
         "sha256": "bad217260a668738f049d08f90ec2a46fcc16f0815fcadeccaf7630d7255dcf5"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "8f310a45bce267f344488516f48033ce5172fe80feecd0f68920994d3786edb2"
     }
   }
